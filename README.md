@@ -1,5 +1,3 @@
-# Excel-sales-operations-Analytics
-Analyzing sales operations data using Microsoft Excel.
 # 📊 Sales Operations Analytics Using Microsoft Excel
 
 ## 📌 Project Overview
